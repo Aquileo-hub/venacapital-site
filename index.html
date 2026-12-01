@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vena Capital</title>
+<meta name="description" content="Vena Capital — site em construção. Contato: contato@venacapital.com.br">
+<meta name="theme-color" content="#0D1726">
+<meta property="og:title" content="Vena Capital">
+<meta property="og:description" content="Site em construção. Contato: contato@venacapital.com.br">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.venacapital.com.br/">
+<link rel="canonical" href="https://www.venacapital.com.br/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0D1726; --ink: #F2F2EF; --muted: #9AA5B4; --accent: #B89B72; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--bg); }
+  body {
+    min-height: 100vh; min-height: 100svh;
+    color: var(--ink);
+    font-family: 'Jost', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+    padding: 48px 24px 40px;
+  }
+  main { display: flex; flex-direction: column; align-items: center; gap: 40px; width: 100%; max-width: 440px; }
+  .logo { display: flex; flex-direction: column; align-items: center; gap: 22px; width: 100%; }
+  .logo svg { width: 100%; max-width: 380px; height: auto; display: block; }
+  .capital { font-size: 22px; font-weight: 400; letter-spacing: 0.62em; padding-left: 0.62em; color: #E4E7EB; }
+  .rule { width: 48px; height: 1px; background: var(--accent); }
+  .status { margin: 0; font-size: 14px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--muted); text-align: center; }
+  footer { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+  .label { font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: #8C97A6; }
+  a { color: #D9DEE5; font-size: 17px; font-weight: 300; text-decoration: none; letter-spacing: 0.02em; }
+  a:hover, a:focus-visible { color: #FFFFFF; text-decoration: underline; text-underline-offset: 4px; }
+  .copy { margin-top: 18px; font-size: 12px; color: #6F7B8C; }
+  @media (max-width: 480px) { .capital { font-size: 16px; } .status { font-size: 12px; } }
+</style>
+</head>
+<body>
+  <div aria-hidden="true" style="height:1px"></div>
+  <main>
+    <h1 class="logo" style="margin:0">
+      <svg viewBox="0 0 420 120" role="img" aria-label="Vena">
+        <polyline points="2,8 42,112 82,8" fill="none" stroke="#F2F2EF" stroke-width="3.2"/>
+        <line x1="124" y1="10" x2="194" y2="10" stroke="#B89B72" stroke-width="4.5"/>
+        <line x1="124" y1="60" x2="194" y2="60" stroke="#F2F2EF" stroke-width="4.5"/>
+        <line x1="124" y1="110" x2="194" y2="110" stroke="#F2F2EF" stroke-width="4.5"/>
+        <polyline points="236,112 236,8 306,112 306,8" fill="none" stroke="#F2F2EF" stroke-width="3.2"/>
+        <polyline points="338,112 378,8 418,112" fill="none" stroke="#F2F2EF" stroke-width="3.2"/>
+      </svg>
+      <span class="capital">CAPITAL</span>
+    </h1>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="status">Site em construção</p>
+  </main>
+  <footer>
+    <span class="label">Contato</span>
+    <a href="mailto:contato@venacapital.com.br">contato@venacapital.com.br</a>
+    <span class="copy">© 2026 Vena Capital</span>
+  </footer>
+</body>
+</html>
